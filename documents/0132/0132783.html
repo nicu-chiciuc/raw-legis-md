@@ -1,16 +1,16 @@
-<script>
+<html><head><script>
 	showversions(2022,'0');
 </script>
-							<div class="popup_act_juridic" onclick="act_juridic_func()"> 
+							</head><body><div class="popup_act_juridic" onclick="act_juridic_func()"> 
 					<span class="popuptext_act_juridic" id="popup_act_juridic">
 						<div class="print_pdf_act">
 							<a onclick="javascript:$('#contentdoc_act').printThis();">
-								<img class="printare"  src="https://www.legis.md/application/views/img/printare.png" />
+								<img class="printare" src="https://www.legis.md/application/views/img/printare.png">
 							</a>
 							<a href="https://www.legis.md/cautare/downloadpdf_act/132783">
-								<img class="pdf"  src="https://www.legis.md/application/views/img/pdf.png" />
+								<img class="pdf" src="https://www.legis.md/application/views/img/pdf.png">
 							</a>
-							<span class="close_act_juridic">&times;</span>
+							<span class="close_act_juridic">×</span>
 						</div>
 						<div class="content_act_juridic" id="contentdoc_act">
 							<br>Fişa actului juridic<br><br>
@@ -18,14 +18,14 @@
         <tbody>
                 <tr>
                         <td width="30%">Denumirea deplină actuală:</td>
-                        <td width="70%">LEGE Nr. 1070 din 22.06.2000 <strong>privind aprobarea Nomenclatorului specialităţilor<br />
-pentru pregătirea cadrelor &icirc;n instituţiile de &icirc;nvăţăm&icirc;nt<br />
+                        <td width="70%">LEGE Nr. 1070 din 22.06.2000 <strong>privind aprobarea Nomenclatorului specialităţilor<br>
+pentru pregătirea cadrelor în instituţiile de învăţămînt<br>
 superior şi mediu de specialitate</strong></td>
                 </tr>
                 <tr>
                         <td width="30%">Denumirea deplină precedentă</td>
-                        <td width="70%">LEGE Nr. 1070 din 22.06.2000 <strong>privind aprobarea Nomenclatorului specialităţilor<br />
-pentru pregătirea cadrelor &icirc;n instituţiile de &icirc;nvăţăm&icirc;nt<br />
+                        <td width="70%">LEGE Nr. 1070 din 22.06.2000 <strong>privind aprobarea Nomenclatorului specialităţilor<br>
+pentru pregătirea cadrelor în instituţiile de învăţămînt<br>
 superior şi mediu de specialitate</strong></td>
                 </tr>
                 <tr>
@@ -50,20 +50,20 @@ superior şi mediu de specialitate</strong></td>
                 </tr>
                 <tr>
                         <td width="30%">Data modificării/datele modificării şi actele normative care modifică (indicând si numărul de ordine a Monitoarelor Oficiale ce conţin aceste modificări)</td>
-                        <td width="70%">LP1437-XIV din 28.12.2000, MO8 25.01.2001 art.29<br />
-LP460-XV din 30.07.01, MO97/17.08.01 art.807<br />
-LP1321-XV 26.07.2002/MO115 08.08.2002&nbsp; art.938<br />
-LP1489-XV din 28.11.2002, MO170 13.12.2002, art.1307<br />
-LP195-XV din 08.05.03, MO99/06.06.03, art.438<br />
-LP241-XV din 13.06.03, MO135/04.07.03, art.543<br />
-LP559-XV&nbsp;din&nbsp;25.12.03,MO6-12/72 din 01.01.2004<br />
-LP151-XV din 14.05.04, MO91-95/11.06.04 art.488<br />
-LP304 din 26.12.12, МО48/05.03.13 art.150; в силу с 05.03.13<br />
+                        <td width="70%">LP1437-XIV din 28.12.2000, MO8 25.01.2001 art.29<br>
+LP460-XV din 30.07.01, MO97/17.08.01 art.807<br>
+LP1321-XV 26.07.2002/MO115 08.08.2002&nbsp; art.938<br>
+LP1489-XV din 28.11.2002, MO170 13.12.2002, art.1307<br>
+LP195-XV din 08.05.03, MO99/06.06.03, art.438<br>
+LP241-XV din 13.06.03, MO135/04.07.03, art.543<br>
+LP559-XV&nbsp;din&nbsp;25.12.03,MO6-12/72 din 01.01.2004<br>
+LP151-XV din 14.05.04, MO91-95/11.06.04 art.488<br>
+LP304 din 26.12.12, МО48/05.03.13 art.150; в силу с 05.03.13<br>
 LP79 din 24.05.18, MO195-209/15.06.18 art.338</td>
                 </tr>
                 <tr>
                         <td width="30%">Data abrogării</td>
-                        <td width="70%">-</td>
+                        <td width="70%">01.01.2024</td>
                 </tr>
                 <tr>
                         <td width="30%">Autoritatea emitentă</td>
@@ -80,6 +80,9 @@ LP79 din 24.05.18, MO195-209/15.06.18 art.338</td>
 			<div class="init-affix hidden-sm" data-spy="affix" data-offset-top="8">
 				<div id="block-years">
 					<ul class="list-dates list-years">
+													<li class="" id="year2024">
+								<a href="#" onclick="showDetails(null, '138911')">2024</a>
+							</li>
 													<li class=" active " id="year2022">
 								<a href="#" onclick="showDetails(null, '132783')">2022</a>
 							</li>
@@ -124,7 +127,7 @@ LP79 din 24.05.18, MO195-209/15.06.18 art.338</td>
 				<div class="panel-body">
 																				<div class="popup_act_juridic_link" onclick="act_juridic_func()">Fişa actului juridic								</div>
 							
-							<input type="image" class="closedoc pull-right" onclick="javascript:closePage()" src="https://www.legis.md/application/views/img/closedoc.png" value=""/>
+							<input type="image" class="closedoc pull-right" onclick="javascript:closePage()" src="https://www.legis.md/application/views/img/closedoc.png" value="">
 								<div class="init-affix" data-spy="affix" data-offset-top="0">
                                                                         <a class="btn btn-primary btn-sm active" onclick="javascript:$('#contentdoc').printThis();">
 										<span class="glyphicon glyphicon-print">Print</span>
@@ -134,40 +137,40 @@ LP79 din 24.05.18, MO195-209/15.06.18 art.338</td>
 									</a>
 									
 																										</div>
-								<div class="docx" >
+								<div class="docx">
 									<div id="contentdoc" class="doc">
 										<div class="text-center">
-											<div class="doclogo"><img src="https://www.legis.md/doclogo.jpg" /></div>
+											<div class="doclogo"><img src="https://www.legis.md/doclogo.jpg"></div>
 											<h4 style="font-size:16px;">Republica Moldova</h4>
 											<h4 style="font-size:16px;"><strong>PARLAMENTUL</strong></h4>
-											<h4 style="font-size:16px;"><b>LEGE</b> Nr.												1070 <br />din  22-06-2000											</h4>
-											<h4 style="font-size:16px;"><strong>privind aprobarea Nomenclatorului specialităţilor<br />
-pentru pregătirea cadrelor &icirc;n instituţiile de &icirc;nvăţăm&icirc;nt<br />
+											<h4 style="font-size:16px;"><b>LEGE</b> Nr.												1070 <br>din  22-06-2000											</h4>
+											<h4 style="font-size:16px;"><strong>privind aprobarea Nomenclatorului specialităţilor<br>
+pentru pregătirea cadrelor în instituţiile de învăţămînt<br>
 superior şi mediu de specialitate</strong></h4>
 										</div>
 										<h4 style="font-size:16px;">Publicat : 03-08-2000 
 												în  Monitorul Oficial												Nr.												94-97 art.												676																																															</h4>
 										<span style="font-family:times new roman,times,serif;font-size:16px;"><p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><em><span style="color:red;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">MODIFICAT</span></span></span></em></p>
 
-<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><em><span style="color:blue;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">LP156 din 09.06.22, MO194-200/01.07.22 art.358 </span></span></span></em><em><span style="color:blue;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">&icirc;n vigoare 01.07.22</span></span></span></em></p>
+<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><em><span style="color:blue;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">LP156 din 09.06.22, MO194-200/01.07.22 art.358 </span></span></span></em><em><span style="color:blue;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">în vigoare 01.07.22</span></span></span></em></p>
 
 <p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;">&nbsp;</p>
 
 <p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><span style="color:black;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">Parlamentul adoptă prezenta lege organică.</span></span></span></p>
 
-<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><span style="color:black;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">&nbsp;<strong>Art. 1.</strong>&nbsp;- Se aprobă, pentru instituţiile de &icirc;nvăţăm&icirc;nt de stat şi private, Nomenclatorul specialităţilor pentru pregătirea cadrelor &icirc;n instituţiile de &icirc;nvăţăm&icirc;nt superior şi mediu de specialitate, expus &icirc;n anexă, care este parte integrantă a prezentei legi.</span></span></span></p>
+<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><span style="color:black;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">&nbsp;<strong>Art. 1.</strong>&nbsp;- Se aprobă, pentru instituţiile de învăţămînt de stat şi private, Nomenclatorul specialităţilor pentru pregătirea cadrelor în instituţiile de învăţămînt superior şi mediu de specialitate, expus în anexă, care este parte integrantă a prezentei legi.</span></span></span></p>
 
 <p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><strong><span style="color:black;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">Art. 2.</span></span></span></strong><span style="color:black;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">&nbsp;- Guvernul:</span></span></span></p>
 
-<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><span style="color:black;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">va &icirc;ntreprinde măsurile necesare &icirc;n vederea aplicării &icirc;ntocmai a nomenclatorului nominalizat, &icirc;ncep&icirc;nd cu anul de studii 2000-2001;</span></span></span></p>
+<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><span style="color:black;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">va întreprinde măsurile necesare în vederea aplicării întocmai a nomenclatorului nominalizat, începînd cu anul de studii 2000-2001;</span></span></span></p>
 
-<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><span style="color:black;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">va stabili durata studiilor &icirc;n &icirc;nvăţăm&icirc;ntul de zi pe specialităţi, titlurile şi calificările obţinute de către absolvenţii instituţiilor de &icirc;nvăţăm&icirc;nt superior şi mediu de specialitate;</span></span></span></p>
+<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><span style="color:black;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">va stabili durata studiilor în învăţămîntul de zi pe specialităţi, titlurile şi calificările obţinute de către absolvenţii instituţiilor de învăţămînt superior şi mediu de specialitate;</span></span></span></p>
 
-<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><span style="color:black;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">va asigura, exclusiv &icirc;n instituţiile de &icirc;nvăţăm&icirc;nt de stat, pregătirea cadrelor la specialităţile &quot;Drept şi activitate vamală&quot;, &quot;Administraţie publică &quot;, precum şi la specialităţile de profil medical şi farmaceutic, militar şi la cele ce ţin de protecţia ordinii publice şi securitatea statului;</span></span></span></p>
+<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><span style="color:black;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">va asigura, exclusiv în instituţiile de învăţămînt de stat, pregătirea cadrelor la specialităţile "Drept şi activitate vamală", "Administraţie publică ", precum şi la specialităţile de profil medical şi farmaceutic, militar şi la cele ce ţin de protecţia ordinii publice şi securitatea statului;</span></span></span></p>
 
-<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><span style="color:black;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">va asigura un control strict, &icirc;n conformitate cu legislaţia, asupra pregătirii cadrelor la specialităţile de profil medical şi farmaceutic;</span></span></span></p>
+<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><span style="color:black;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">va asigura un control strict, în conformitate cu legislaţia, asupra pregătirii cadrelor la specialităţile de profil medical şi farmaceutic;</span></span></span></p>
 
-<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><span style="color:black;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">va stabili modul de coordonare a cotei de pregătire a cadrelor &icirc;n instituţiile de &icirc;nvăţăm&icirc;nt private.</span></span></span></p>
+<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><span style="color:black;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">va stabili modul de coordonare a cotei de pregătire a cadrelor în instituţiile de învăţămînt private.</span></span></span></p>
 
 <p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;">&nbsp;</p>
 
@@ -179,9 +182,9 @@ superior şi mediu de specialitate</strong></h4>
 
 <p align="right" style="text-align:right;">Anexă</p>
 
-<p align="center" style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:center;text-indent:42.55pt;"><strong><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">NOMENCLATORUL</span></span></strong><br />
-<span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;"><strong>specialităţilor pentru pregătirea cadrelor</strong><br />
-<strong>&icirc;n instituţiile de &icirc;nvăţăm&icirc;nt superior şi mediu de specialitate</strong></span></span></p>
+<p align="center" style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:center;text-indent:42.55pt;"><strong><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">NOMENCLATORUL</span></span></strong><br>
+<span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;"><strong>specialităţilor pentru pregătirea cadrelor</strong><br>
+<strong>în instituţiile de învăţămînt superior şi mediu de specialitate</strong></span></span></p>
 
 <table align="center" border="0" cellpadding="0" cellspacing="0" style="width:529px;border-collapse:collapse;" width="529">
 	<tbody>
@@ -444,7 +447,7 @@ superior şi mediu de specialitate</strong></h4>
 		</tr>
 		<tr>
 			<td style="width:346px;border-top:none;border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;vertical-align:top;">
-			<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">1203 Pedagogia &icirc;nvăţăm&icirc;ntului primar</span></span></p>
+			<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">1203 Pedagogia învăţămîntului primar</span></span></p>
 			</td>
 		</tr>
 		<tr>
@@ -593,7 +596,7 @@ superior şi mediu de specialitate</strong></h4>
 		</tr>
 		<tr>
 			<td style="width:346px;border-top:none;border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;vertical-align:top;">
-			<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">1604 Instruire &icirc;n artele plastice</span></span></p>
+			<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">1604 Instruire în artele plastice</span></span></p>
 			</td>
 		</tr>
 		<tr>
@@ -732,7 +735,7 @@ superior şi mediu de specialitate</strong></h4>
 		</tr>
 		<tr>
 			<td style="width:346px;border-top:none;border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;vertical-align:top;">
-			<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">1872* Instruire &icirc;n inginerie</span></span></p>
+			<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">1872* Instruire în inginerie</span></span></p>
 			</td>
 		</tr>
 		<tr>
@@ -837,12 +840,12 @@ superior şi mediu de specialitate</strong></h4>
 			<td style="width:346px;border-top:none;border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;vertical-align:top;">
 			<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">2007 Maşini şi aparate </span></span></p>
 
-			<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">&icirc;n industria alimentară</span></span></p>
+			<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">în industria alimentară</span></span></p>
 			</td>
 		</tr>
 		<tr>
 			<td style="width:346px;border-top:none;border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;vertical-align:top;">
-			<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">2008 Maşini şi aparate &icirc;n industria uşoară</span></span></p>
+			<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">2008 Maşini şi aparate în industria uşoară</span></span></p>
 			</td>
 		</tr>
 		<tr>
@@ -1021,7 +1024,7 @@ superior şi mediu de specialitate</strong></h4>
 			<td style="width:346px;border-top:none;border-left:none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;vertical-align:top;">
 			<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">2302 Modelarea şi tehnologia </span></span></p>
 
-			<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">confecţiilor din piele şi din &icirc;nlocuitori</span></span></p>
+			<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;"><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;">confecţiilor din piele şi din înlocuitori</span></span></p>
 			</td>
 		</tr>
 		<tr>
@@ -1273,27 +1276,27 @@ superior şi mediu de specialitate</strong></h4>
 
 <p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;">&nbsp;_________________________________</p>
 
-<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><span style="color:black;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">*Pregătirea se efectuează numai &icirc;n instituţiile de &icirc;nvăţăm&icirc;nt superior&nbsp;universitar.</span></span></span></p>
+<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><span style="color:black;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">*Pregătirea se efectuează numai în instituţiile de învăţămînt superior&nbsp;universitar.</span></span></span></p>
 
-<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><span style="color:black;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">**Pregătirea se efectuează numai &icirc;n instituţiile de &icirc;nvăţăm&icirc;nt mediu de specialitate.</span></span></span></p>
+<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><span style="color:black;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">**Pregătirea se efectuează numai în instituţiile de învăţămînt mediu de specialitate.</span></span></span></p>
 
 <p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><strong><span style="color:black;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">Notă:</span></span></span></strong></p>
 
-<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><span style="color:black;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">1. Specializările pe domenii de activitate se determină, &icirc;n funcţie de cererea pieţei muncii, de către&nbsp;Ministerul Economiei de comun acord cu&nbsp;Ministerul Muncii și Protecției Sociale&nbsp;şi&nbsp;Ministerul Educației și Cercetării, la propunerile ministerelor şi instituţiilor de&nbsp;&icirc;nvăţăm&icirc;nt interesate.</span></span></span></p>
+<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><span style="color:black;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">1. Specializările pe domenii de activitate se determină, în funcţie de cererea pieţei muncii, de către&nbsp;Ministerul Economiei de comun acord cu&nbsp;Ministerul Muncii și Protecției Sociale&nbsp;şi&nbsp;Ministerul Educației și Cercetării, la propunerile ministerelor şi instituţiilor de&nbsp;învăţămînt interesate.</span></span></span></p>
 
-<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><em><span style="color:blue;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">[Pct.1 modificat prin LP156 din 09.06.22, MO194-200/01.07.22 art.358 </span></span></span></em><em><span style="color:blue;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">&icirc;n vigoare 01.07.22</span></span></span></em><em><span style="color:blue;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">]</span></span></span></em></p>
+<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><em><span style="color:blue;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">[Pct.1 modificat prin LP156 din 09.06.22, MO194-200/01.07.22 art.358 </span></span></span></em><em><span style="color:blue;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">în vigoare 01.07.22</span></span></span></em><em><span style="color:blue;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">]</span></span></span></em></p>
 
-<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><span style="color:black;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">2. La specialităţile &quot;Limbi moderne şi clasice&quot;, &quot;Canto&quot; &quot;Coregrafie&quot;, &quot; Arhitectură&quot;, &quot; Psihologie&quot;, &quot;Farmacie&quot; &quot;Medicină veterinară &quot; şi la cele de profil. medical, studiile se organizează numai la &icirc;nvăţăm&icirc;ntul de zi.</span></span></span></p>
+<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><span style="color:black;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">2. La specialităţile "Limbi moderne şi clasice", "Canto" "Coregrafie", " Arhitectură", " Psihologie", "Farmacie" "Medicină veterinară " şi la cele de profil. medical, studiile se organizează numai la învăţămîntul de zi.</span></span></span></p>
 
 <p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><span style="color:black;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">3. La specialităţile de profil. pedagogic, de comun acord cu&nbsp;Ministerul Educației și Cercetării, se permite instruirea concomitentă la două specialităţi pedagogice.</span></span></span></p>
 
-<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><em><span style="color:blue;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">[Pct.3 modificat prin LP156 din 09.06.22, MO194-200/01.07.22 art.358 </span></span></span></em><em><span style="color:blue;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">&icirc;n vigoare 01.07.22</span></span></span></em><em><span style="color:blue;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">]</span></span></span></em></p>
+<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><em><span style="color:blue;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">[Pct.3 modificat prin LP156 din 09.06.22, MO194-200/01.07.22 art.358 </span></span></span></em><em><span style="color:blue;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">în vigoare 01.07.22</span></span></span></em><em><span style="color:blue;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">]</span></span></span></em></p>
 
-<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><span style="color:black;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">4. La specialităţile &quot;Medicină generală&quot;, &quot;Stomatologie&quot; şi &quot;Farmacie&quot; se permite instruirea şi &icirc;n colegiile de medicină, conform specializărilor aprobate de&nbsp;Ministerul Sănătății.</span></span></span></p>
+<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><span style="color:black;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">4. La specialităţile "Medicină generală", "Stomatologie" şi "Farmacie" se permite instruirea şi în colegiile de medicină, conform specializărilor aprobate de&nbsp;Ministerul Sănătății.</span></span></span></p>
 
-<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><em><span style="color:blue;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">[Pct.4 modificat prin LP156 din 09.06.22, MO194-200/01.07.22 art.358 </span></span></span></em><em><span style="color:blue;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">&icirc;n vigoare 01.07.22</span></span></span></em><em><span style="color:blue;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">]</span></span></span></em></p>
+<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><em><span style="color:blue;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">[Pct.4 modificat prin LP156 din 09.06.22, MO194-200/01.07.22 art.358 </span></span></span></em><em><span style="color:blue;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">în vigoare 01.07.22</span></span></span></em><em><span style="color:blue;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">]</span></span></span></em></p>
 
-<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><span style="color:black;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">5. La specialităţile de profil militar se permite instruirea concomitentă la a doua specialitate &quot;2051 Transport auto&quot; sau &quot;2101 Telecomunicaţii&quot;.</span></span></span></p>
+<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;"><span style="color:black;"><span style="font-family:times new roman,serif;"><span style="font-size:10.0pt;">5. La specialităţile de profil militar se permite instruirea concomitentă la a doua specialitate "2051 Transport auto" sau "2101 Telecomunicaţii".</span></span></span></p>
 </span>
 										<div class="footer-sign">
 										</div>
@@ -1302,10 +1305,10 @@ superior şi mediu de specialitate</strong></h4>
 									<div class="footer-buttons">
 										<div class="group-buttons clearfix">
 											<a onclick="javascript:$('#contentdoc').printThis();">
-												<img class="printare"  src="https://www.legis.md/application/views/img/printare.png" />
+												<img class="printare" src="https://www.legis.md/application/views/img/printare.png">
 											</a>
 											<a href="https://www.legis.md/cautare/downloadpdf/132783">
-												<img class="pdf"  src="https://www.legis.md/application/views/img/pdf.png" />
+												<img class="pdf" src="https://www.legis.md/application/views/img/pdf.png">
 											</a>
 										</div>
 									</div>
@@ -1323,63 +1326,68 @@ superior şi mediu de specialitate</strong></h4>
 				<div id="block-dates">
 					<ul class="list-dates">
 							
-							<li class="tab ultima active  versions classyear2022">
-								<a href = "#" onClick="showDetails(null, '132783')">
+							<li class="tab ultima  versions classyear2024">
+								<a href="#" onclick="showDetails(null, '138911')">
+									01-01-2024</a>
+							</li>
+							
+							<li class="tab no active  versions classyear2022">
+								<a href="#" onclick="showDetails(null, '132783')">
 									01-07-2022</a>
 							</li>
 							
 							<li class="tab no  versions classyear2018">
-								<a href = "#" onClick="showDetails(null, '108446')">
+								<a href="#" onclick="showDetails(null, '108446')">
 									15-06-2018</a>
 							</li>
 							
 							<li class="tab no  versions classyear2013">
-								<a href = "#" onClick="showDetails(null, '65622')">
+								<a href="#" onclick="showDetails(null, '65622')">
 									05-03-2013</a>
 							</li>
 							
 							<li class="tab no  versions classyear2004">
-								<a href = "#" onClick="showDetails(null, '65620')">
+								<a href="#" onclick="showDetails(null, '65620')">
 									11-06-2004</a>
 							</li>
 							
 							<li class="tab no  versions classyear2004">
-								<a href = "#" onClick="showDetails(null, '65619')">
+								<a href="#" onclick="showDetails(null, '65619')">
 									01-01-2004</a>
 							</li>
 							
 							<li class="tab no  versions classyear2003">
-								<a href = "#" onClick="showDetails(null, '65616')">
+								<a href="#" onclick="showDetails(null, '65616')">
 									04-07-2003</a>
 							</li>
 							
 							<li class="tab no  versions classyear2003">
-								<a href = "#" onClick="showDetails(null, '65614')">
+								<a href="#" onclick="showDetails(null, '65614')">
 									06-06-2003</a>
 							</li>
 							
 							<li class="tab no  versions classyear2002">
-								<a href = "#" onClick="showDetails(null, '65612')">
+								<a href="#" onclick="showDetails(null, '65612')">
 									13-12-2002</a>
 							</li>
 							
 							<li class="tab no  versions classyear2002">
-								<a href = "#" onClick="showDetails(null, '65611')">
+								<a href="#" onclick="showDetails(null, '65611')">
 									08-08-2002</a>
 							</li>
 							
 							<li class="tab no  versions classyear2001">
-								<a href = "#" onClick="showDetails(null, '65609')">
+								<a href="#" onclick="showDetails(null, '65609')">
 									17-08-2001</a>
 							</li>
 							
 							<li class="tab no  versions classyear2001">
-								<a href = "#" onClick="showDetails(null, '65608')">
+								<a href="#" onclick="showDetails(null, '65608')">
 									25-01-2001</a>
 							</li>
 							
 							<li class="tab no  versions classyear2000">
-								<a href = "#" onClick="showDetails(null, '65607')">
+								<a href="#" onclick="showDetails(null, '65607')">
 									03-08-2000</a>
 							</li>
 											</ul>
@@ -1389,3 +1397,4 @@ superior şi mediu de specialitate</strong></h4>
 	</div>
 </div>
 
+</body></html>
