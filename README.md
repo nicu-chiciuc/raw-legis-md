@@ -9,8 +9,7 @@ consolidated version of an act.
   and the full text with notes naming the act behind each change. Files up to 155991 came from an earlier
   archive as the bare fragment; later ones, and any file replaced since, are the same fragment wrapped in
   `<html>`.
-- New pages are added as legis.md publishes them. legis.md sometimes edits a page after publishing it; the
-  file is then replaced with the page's new copy, and git history keeps the earlier one.
+- New pages are added as legis.md publishes them, and a file is replaced when legis.md edits its page.
 
 To get only part of it:
 
