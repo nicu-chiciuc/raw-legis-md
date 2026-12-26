@@ -1,16 +1,16 @@
-<script>
+<html><head><script>
 	showversions(2016,'0');
 </script>
-							<div class="popup_act_juridic" onclick="act_juridic_func()"> 
+							</head><body><div class="popup_act_juridic" onclick="act_juridic_func()"> 
 					<span class="popuptext_act_juridic" id="popup_act_juridic">
 						<div class="print_pdf_act">
 							<a onclick="javascript:$('#contentdoc_act').printThis();">
-								<img class="printare"  src="https://www.legis.md/application/views/img/printare.png" />
+								<img class="printare" src="https://www.legis.md/application/views/img/printare.png">
 							</a>
 							<a href="https://www.legis.md/cautare/downloadpdf_act/95469">
-								<img class="pdf"  src="https://www.legis.md/application/views/img/pdf.png" />
+								<img class="pdf" src="https://www.legis.md/application/views/img/pdf.png">
 							</a>
-							<span class="close_act_juridic">&times;</span>
+							<span class="close_act_juridic">×</span>
 						</div>
 						<div class="content_act_juridic" id="contentdoc_act">
 							<br>Fişa actului juridic<br><br>
@@ -50,7 +50,7 @@
                 </tr>
                 <tr>
                         <td width="30%">Data abrogării</td>
-                        <td width="70%">-</td>
+                        <td width="70%">12.09.2024</td>
                 </tr>
                 <tr>
                         <td width="30%">Autoritatea emitentă</td>
@@ -67,6 +67,9 @@
 			<div class="init-affix hidden-sm" data-spy="affix" data-offset-top="8">
 				<div id="block-years">
 					<ul class="list-dates list-years">
+													<li class="" id="year2024">
+								<a href="#" onclick="showDetails(null, '145056')">2024</a>
+							</li>
 													<li class=" active " id="year2016">
 								<a href="#" onclick="showDetails(null, '95469')">2016</a>
 							</li>
@@ -90,7 +93,7 @@
 				<div class="panel-body">
 																				<div class="popup_act_juridic_link" onclick="act_juridic_func()">Fişa actului juridic								</div>
 							
-							<input type="image" class="closedoc pull-right" onclick="javascript:closePage()" src="https://www.legis.md/application/views/img/closedoc.png" value=""/>
+							<input type="image" class="closedoc pull-right" onclick="javascript:closePage()" src="https://www.legis.md/application/views/img/closedoc.png" value="">
 								<div class="init-affix" data-spy="affix" data-offset-top="0">
                                                                         <a class="btn btn-primary btn-sm active" onclick="javascript:$('#contentdoc').printThis();">
 										<span class="glyphicon glyphicon-print">Print</span>
@@ -100,20 +103,20 @@
 									</a>
 									
 																										</div>
-								<div class="docx" >
+								<div class="docx">
 									<div id="contentdoc" class="doc">
 										<div class="text-center">
-											<div class="doclogo"><img src="https://www.legis.md/doclogo.jpg" /></div>
+											<div class="doclogo"><img src="https://www.legis.md/doclogo.jpg"></div>
 											<h4 style="font-size:16px;">Republica Moldova</h4>
 											<h4 style="font-size:16px;"><strong>GUVERNUL</strong></h4>
-											<h4 style="font-size:16px;"><b>HOTĂRÂRE</b> Nr.												1102 <br />din  30-09-2016											</h4>
+											<h4 style="font-size:16px;"><b>HOTĂRÂRE</b> Nr.												1102 <br>din  30-09-2016											</h4>
 											<h4 style="font-size:16px;">pentru aprobarea semnării Acordului dintre Guvernul Republicii Moldova și Guvernul României privind colaborarea în domeniul combaterii căderilor de grindină în zona transfrontalieră moldo-română</h4>
 										</div>
 										<h4 style="font-size:16px;">Publicat : 07-10-2016 
 												în  Monitorul Oficial												Nr.												347-352 art.												1194																																															</h4>
 										<span style="font-family:times new roman,times,serif;font-size:16px;"><p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;line-height:normal;"><span style="font-size:16px;"><span style="font-family:times new roman,times,serif;">Guvernul HOTĂRĂŞTE:</span></span></p>
 
-<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;line-height:normal;"><span style="font-size:16px;"><span style="font-family:times new roman,times,serif;">Se aprobă semnarea Acordului dintre Guvernul Rom&acirc;niei și Guvernul Republicii Moldova privind colaborarea &icirc;n domeniul combaterii căderilor de grindină &icirc;n zona transfrontalieră moldo-rom&acirc;nă.</span></span></p>
+<p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;line-height:normal;"><span style="font-size:16px;"><span style="font-family:times new roman,times,serif;">Se aprobă semnarea Acordului dintre Guvernul României și Guvernul Republicii Moldova privind colaborarea în domeniul combaterii căderilor de grindină în zona transfrontalieră moldo-română.</span></span></p>
 
 <p style="margin-bottom:0cm;margin-bottom:.0001pt;text-align:justify;text-indent:42.55pt;line-height:normal;">&nbsp;</p>
 
@@ -150,10 +153,10 @@
 									<div class="footer-buttons">
 										<div class="group-buttons clearfix">
 											<a onclick="javascript:$('#contentdoc').printThis();">
-												<img class="printare"  src="https://www.legis.md/application/views/img/printare.png" />
+												<img class="printare" src="https://www.legis.md/application/views/img/printare.png">
 											</a>
 											<a href="https://www.legis.md/cautare/downloadpdf/95469">
-												<img class="pdf"  src="https://www.legis.md/application/views/img/pdf.png" />
+												<img class="pdf" src="https://www.legis.md/application/views/img/pdf.png">
 											</a>
 										</div>
 									</div>
@@ -171,8 +174,13 @@
 				<div id="block-dates">
 					<ul class="list-dates">
 							
-							<li class="tab ultima active  versions classyear2016">
-								<a href = "#" onClick="showDetails(null, '95469')">
+							<li class="tab ultima  versions classyear2024">
+								<a href="#" onclick="showDetails(null, '145056')">
+									12-09-2024</a>
+							</li>
+							
+							<li class="tab no active  versions classyear2016">
+								<a href="#" onclick="showDetails(null, '95469')">
 									07-10-2016</a>
 							</li>
 											</ul>
@@ -182,3 +190,4 @@
 	</div>
 </div>
 
+</body></html>
